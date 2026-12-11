@@ -1,0 +1,10 @@
+/.lake/
+/.cache/
+/.tmp/
+__pycache__/
+*.olean
+*.ilean
+*.olean.private
+*.olean.server
+*.ir
+*.trace

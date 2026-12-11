@@ -1,0 +1,3 @@
+# Keep the exact proof and evidence bytes on Windows and Unix.
+* -text
+*.sh text eol=lf

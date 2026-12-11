@@ -1,0 +1,25 @@
+name = "cantor_spectra"
+version = "0.1.0"
+packagesDir = ".lake/canonicalPackages"
+defaultTargets = ["Cantor", "Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52"
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti.git"
+rev = "2d98ec7a2fe297d5f4efbc5a0425d49d53383ce0"
+
+[[lean_lib]]
+name = "Cantor"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

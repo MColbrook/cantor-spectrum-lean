@@ -1,0 +1,103 @@
+version: "v0.4"
+project:
+  name: "Cantor Spectrum Near the Bottom and a Spectral Half-Line for Bohr Almost-Periodic Schrödinger Operators"
+  description: >-
+    This Lean formalization gives an affirmative answer to Question 4 of Damanik,
+    Fillman and Gorodetski. In every dimension d ≥ 2, there exist bounded real
+    Bohr almost-periodic potentials V for which the continuum Schrödinger operator
+    −Δ + V has purely absolutely continuous spectrum C ∪ [1, ∞). The set C is a
+    homogeneous Cantor subset of [0, 1] containing both endpoints. The uniform
+    norm of V and the Lebesgue measure of [0, 1] ∖ C can be made arbitrarily
+    small simultaneously. The proof constructs a large homogeneous Cantor set
+    whose sum with a prescribed sufficiently thin compact set is nowhere dense,
+    realizes a one-dimensional spectrum by inverse spectral theory, and combines
+    the one-dimensional operators by separation of variables.
+  authors: ["Matthew J. Colbrook"]
+  responsible_maintainers: ["Matthew J. Colbrook"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.SP", "math.CA"]
+  msc2020: ["35J10", "34L40", "47A10", "42A75", "28A80"]
+sources:
+  - title: "Cantor spectrum near the bottom and a spectral half-line for Bohr almost-periodic Schrödinger operators"
+    authors: ["Matthew J. Colbrook"]
+    type: "paper"
+    id: "doi:10.5281/zenodo.24412674"
+    relationship: "formalizes"
+    note: >-
+      Manuscript dated 21 November 2026, with the DOI recorded on its title page.
+      SHA-256 of the reviewed TeX source is
+      a3eba067b87d645b07fe9647e4e2f61f707b912467e95b409fc97d5256758a56.
+  - title: "Multidimensional Schrödinger operators whose spectrum features a half-line and a Cantor set"
+    authors: ["David Damanik", "Jake Fillman", "Anton Gorodetski"]
+    type: "paper"
+    id: "doi:10.1016/j.jfa.2020.108911"
+    relationship: "background"
+    note: "Section 6, Question 4 poses the almost-periodic potential problem answered here. See also Remark 1.3(d)."
+related_formalizations:
+  - id: "https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52"
+    relationship: "builds-on"
+    note: "Real and complex analysis, measure, topology, functional analysis and proof-producing tactics."
+  - id: "https://github.com/TauCetiProject/TauCeti/tree/2d98ec7a2fe297d5f4efbc5a0425d49d53383ce0"
+    relationship: "builds-on"
+    note: "Unbounded operators and spectral measures, Floquet theory, harmonic analysis and conformal mapping."
+  - id: "https://github.com/adambornemann-glitch/Spectra/tree/8dbaaf6728d1342ae16acf79fd7eef7c59b37e63"
+    relationship: "adapts"
+    note: "The von Neumann self-adjointness criterion in Cantor/Operators/SelfAdjointCriterion.lean adapts Adam Bornemann's Spectra proof."
+status:
+  scope: >-
+    All six numbered results in Colbrook's paper are proved. Comparator selects
+    thirty theorems and two definitions specified by their operator graphs.
+    The scope includes the actual continuum operator on H², the full separated
+    potential, the exact spectrum and spectral type, and both strict allowances.
+    Prescribed positive transition energies and constant energy shifts are
+    separately checked corollaries. Detailed proof and trust records are in
+    verification/RESULTS.md.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI Codex (precise model revision unrecorded)"]
+      framework: "Codex desktop"
+      tool_setup: >-
+        Parallel AI agents wrote the Lean development, reviewed statements against
+        the source, and reviewed proofs and exposition. Proof-producing tactics
+        handle the numerical bounds. Strict Lean Comparator, Lean's default
+        kernel, NanoDa and con-ron checked the selected targets in the pinned
+        environment. Exact commands and outputs are in verification/.
+  notes: >-
+    The source paper credits an interaction between its author and ChatGPT 6.
+    AI contributions to the Lean code and its reviews are identified separately
+    in ATTRIBUTION.md and reviews/.
+fidelity:
+  divergences: >-
+    Dimension d ≥ 2 is represented by d = k + 1 with k ≥ 1. The proof
+    specializes general estimates to the manuscript's constants and constructs
+    the needed inverse spectral realization directly for every gap cardinality.
+    The complete general classification of reflectionless operators in the
+    cited literature, historical assertions and bibliographic accuracy are
+    outside the formal claims. The deliberate specification holes in
+    Challenge.lean are excluded from the solution proof counts.
+review:
+  status: "agent-reviewed"
+  reviewers:
+    - "OpenAI Codex agents (AI reviews of statement fidelity, proof correctness and clarity)"
+  notes: >-
+    Matthew J. Colbrook, the sole author of the paper, checked that the Lean
+    statements in Challenge.lean express the mathematical results of the paper.
+    This is the author's statement-fidelity declaration. Separate AI reviews
+    addressed statement fidelity, proof correctness and clarity. Their scope and
+    shared dependencies are described in reviews/. Kernel verification is
+    recorded in verification/RESULTS.md.
+alignment:
+  namespace: "CantorPaper"
+  statements:
+    - {source: "Theorem 1.1", lean: "CantorPaper.cantor_spectrum_and_half_line", module: "Solution", status: "proved"}
+    - {source: "Proposition 2.1", lean: "CantorPaper.thin_limit_periodic_spectrum", module: "Solution", status: "proved"}
+    - {source: "Theorem 3.1", lean: "CantorPaper.homogeneous_cantor_nowhere_dense_sum", module: "Solution", status: "proved"}
+    - {source: "Lemma 3.2", lean: "CantorPaper.interval_merging", module: "Solution", status: "proved"}
+    - {source: "Proposition 4.1", lean: "CantorPaper.inverse_spectral_realization", module: "Solution", status: "proved"}
+    - {source: "Lemma 4.2 (spectrum)", lean: "CantorPaper.finite_tensor_spectrum", module: "Solution", status: "proved"}
+    - {source: "Lemma 4.2 (spectral type)", lean: "CantorPaper.finite_tensor_pureAC", module: "Solution", status: "proved"}

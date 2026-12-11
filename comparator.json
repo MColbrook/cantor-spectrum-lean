@@ -1,0 +1,45 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "CantorPaper.homogeneous_cantor_nowhere_dense_sum",
+    "CantorPaper.interval_merging",
+    "CantorPaper.halfLine_sum_identity",
+    "CantorPaper.clipped_sum_density",
+    "CantorPaper.perfect_of_local_density",
+    "CantorPaper.geometric_assembly",
+    "CantorPaper.halfLine_extension_density",
+    "CantorPaper.trace_term_bound",
+    "CantorPaper.trace_tsum_bound",
+    "CantorPaper.trace_uniform_norm_bound",
+    "CantorPaper.stage_ratio_hasSum",
+    "CantorPaper.stage_ratio_tsum",
+    "CantorPaper.small_radius_density_arithmetic",
+    "CantorPaper.half_radius_density_arithmetic",
+    "CantorPaper.clipped_density_arithmetic",
+    "CantorPaper.potential_norm_budget",
+    "CantorPaper.closedTensorSum_isSelfAdjoint",
+    "CantorPaper.closedTensorSum_graph",
+    "CantorPaper.closedTensorSum_lowerBound",
+    "CantorPaper.finite_tensor_spectrum",
+    "CantorPaper.finite_tensor_pureAC",
+    "CantorPaper.schrodinger_domain",
+    "CantorPaper.schrodinger_weak_graph",
+    "CantorPaper.schrodinger_isSelfAdjoint",
+    "CantorPaper.thin_limit_periodic_spectrum",
+    "CantorPaper.sharp_periodic_band_count",
+    "CantorPaper.exponentially_thin_periodic_approximation",
+    "CantorPaper.inverse_spectral_realization",
+    "CantorPaper.cantor_spectrum_and_half_line",
+    "CantorPaper.large_compact_nowhereDense_sum_of_null"
+  ],
+  "definition_names": [
+    "CantorPaper.closedTensorSum",
+    "CantorPaper.schrodinger"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
