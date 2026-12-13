@@ -1,6 +1,6 @@
 name = "cantor_spectra"
 version = "0.1.0"
-packagesDir = ".lake/canonicalPackages"
+packagesDir = ".lake/packages"
 defaultTargets = ["Cantor", "Challenge", "Solution"]
 
 [[require]]

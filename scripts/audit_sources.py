@@ -22,6 +22,7 @@ assert config['definition_names'] == ['CantorPaper.closedTensorSum', 'CantorPape
 assert len(set(config['theorem_names'])) == compared_count
 assert (root / 'lean-toolchain').read_text().strip() == 'leanprover/lean4:v4.37.0-rc1'
 manifest = json.loads((root / 'lake-manifest.json').read_text(encoding='utf-8-sig'))
+assert manifest.get('packagesDir') == '.lake/packages', 'Palomar requires .lake/packages for this root project'
 assert len(manifest['packages']) == 10
 for package in manifest['packages']:
     assert package['type'] == 'git'

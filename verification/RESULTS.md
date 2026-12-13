@@ -77,6 +77,8 @@ Metadata validation passed.
 
 ## Palomar intake checks
 
+[Palomar run 49084005836](https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/49084005836) stopped before proof checking because the Lake manifest used a custom package directory. The Lakefile and manifest now use `.lake/packages`, as required by the [verifier used in that run](https://github.com/PalomarRegistry/PalomarSubmission/blob/e54accd4d2753bddebc7a485cad6f6ca73ec6df5/scripts/verify_submission.py#L2004-L2026). Only the two Lake file hashes changed in the proof input inventory. The build and kernel results above are from the original release, with the same Lean sources and ten dependency revisions.
+
 `Challenge.lean` has 430 lines and 19,834 bytes. It satisfies both source caps of 1,000 lines and 100 KiB and exceeds the 300-line advisory threshold. These limits come from the locally preserved policy at revision `948d98a183daabdf3936c9524d3900ebe896d790`. The offline environment lacked the compatible Challenge HTML renderer, so rendering and its 8 MiB per-file limit were not tested. Public repository and registry intake checks require the uploaded project. [Palomar submission policy](https://github.com/PalomarRegistry/PalomarPolicy/blob/948d98a183daabdf3936c9524d3900ebe896d790/CONTRIBUTING.md)
 
 ## Scope
