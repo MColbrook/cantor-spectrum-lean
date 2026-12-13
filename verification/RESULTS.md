@@ -7,7 +7,7 @@ The six numbered results are proved in `Solution.lean`. The comparison targets c
 | `Challenge.lean` | `acdd6e466fc6e7d6bb08313b0bb82a361ae8fb63b75536745226e306ef4a5721` |
 | `Solution.lean` | `e084977d855eb4588b55dfd3545b40dd9b9bb6eaec6244623cacfdd50fcafc2e` |
 | `comparator.json` | `3be059784af253c613581113e2b6c2abfc758d00e80afe6b374b1c32da502435` |
-| `formalization.yaml` | `72fefab25a83dd2b40792d7f45bd63a5f40b68a084771cd7bc92dc1b88ecd76b` |
+| `formalization.yaml` | `4922f8bc1fa3998962fef6b787b5b95483ab96b33b16e9a9f78acab160cd2d16` |
 
 ## Release build and axiom checks
 
@@ -61,7 +61,7 @@ The formal proofs derive the geometric-series value \(1/16\), the density consta
 
 ## Metadata validation
 
-The project title was updated to include "in Lean" on 13 December 2026. The updated metadata passed the same pinned v0.4 schema validation; its current hash is in the table above. The original validation output below is retained as a historical record.
+The project title was updated to include "in Lean" on 13 December 2026. The subsequent Palomar revision expanded the source list and added the one-dimensional thin-spectrum construction to the public abstract. The revised metadata passed the pinned v0.4 schema check. The table above gives its current hash. The output below records the original validation.
 
 The metadata passed the standalone upstream v0.4 JSON Schema in an offline check with Python 3.10.12, PyYAML 5.4.1 and jsonschema 3.2.0. To repeat it, supply a local copy of the same upstream schema. The script checks its SHA-256 before validation. [Upstream v0.4 schema](https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json)
 

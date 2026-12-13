@@ -8,7 +8,11 @@ project:
     −Δ + V has purely absolutely continuous spectrum C ∪ [1, ∞). The set C is a
     homogeneous Cantor subset of [0, 1] containing both endpoints. The uniform
     norm of V and the Lebesgue measure of [0, 1] ∖ C can be made arbitrarily
-    small simultaneously. The proof constructs a large homogeneous Cantor set
+    small simultaneously. A separate one-dimensional result uses exponentially
+    thin periodic approximations to construct arbitrarily small limit-periodic
+    potentials with spectral minimum zero. Along a sequence Tₙ → ∞, the spectrum
+    in [0, 1] can be covered by at most cTₙ intervals of length 2 exp(−√Tₙ)
+    for a fixed constant c. The proof constructs a large homogeneous Cantor set
     whose sum with a prescribed sufficiently thin compact set is nowhere dense,
     realizes a one-dimensional spectrum by inverse spectral theory, and combines
     the one-dimensional operators by separation of variables.
@@ -34,6 +38,68 @@ sources:
     id: "doi:10.1016/j.jfa.2020.108911"
     relationship: "background"
     note: "Section 6, Question 4 poses the almost-periodic potential problem answered here. See also Remark 1.3(d)."
+  - title: "Limit-periodic continuum Schrödinger operators with zero measure Cantor spectrum"
+    authors: ["David Damanik", "Jake Fillman", "Milivoje Lukić"]
+    type: "paper"
+    id: "doi:10.4171/JST/186"
+    relationship: "adapts"
+    note: >-
+      Lemma 2.3 bounds the number of periodic spectral bands meeting a bounded
+      energy window. Lemma 3.1 gives arbitrarily close NT-periodic approximants
+      for every sufficiently large integer N. Lean proves the band bound and
+      specializes the approximation to coupling one, with spectral measure at
+      most exp(−√(NT)) in the window. Both estimates enter Proposition 2.1.
+  - title: "Multidimensional Almost-Periodic Schrödinger Operators with Cantor Spectrum"
+    authors: ["David Damanik", "Jake Fillman", "Anton Gorodetski"]
+    type: "paper"
+    id: "doi:10.1007/s00023-019-00768-5"
+    relationship: "adapts"
+    note: >-
+      The proof of Theorem 1.2 in Section 3 iterates periodic approximations
+      and enlarges the spectral bands to cover the limiting spectrum.
+      Proposition 2.1 adapts this argument to arbitrarily small one-dimensional
+      potentials, shifts the spectral minimum to zero and retains the explicit
+      interval counts and lengths needed for finite sums of the spectrum in [0, 1].
+  - title: "Almost periodic Sturm-Liouville operators with Cantor homogeneous spectrum"
+    authors: ["Mikhail Sodin", "Peter Yuditskii"]
+    type: "paper"
+    id: "doi:10.1007/BF02566026"
+    relationship: "adapts"
+    note: >-
+      Proposition 4.1 uses surjectivity of the Dirichlet divisor parametrization
+      in Section 1.8. Choosing the left endpoint of each gap gives a reflectionless
+      potential with the prescribed homogeneous spectrum and summable gap lengths.
+      Lean constructs the required realization directly. The general classification
+      of reflectionless operators is outside the scope of the formalization.
+  - title: "Spectral properties of a class of reflectionless Schrödinger operators"
+    authors: ["Fritz Gesztesy", "Peter Yuditskii"]
+    type: "paper"
+    id: "doi:10.1016/j.jfa.2006.08.006"
+    relationship: "adapts"
+    note: >-
+      Theorems 2.5 and 3.4 give a continuous Bohr almost-periodic representative
+      and purely absolutely continuous spectrum, respectively. With spectral
+      minimum zero, each term of the trace formula (2.46)–(2.48) is bounded
+      in absolute value by the corresponding gap length. Summation gives the
+      bound almost everywhere, and continuity yields the uniform norm bound
+      by the total gap length in Proposition 4.1.
+  - title: "Critical points of Green's function, harmonic measure, and the corona problem"
+    authors: ["Peter W. Jones", "Donald E. Marshall"]
+    type: "paper"
+    id: "doi:10.1007/BF02384430"
+    relationship: "adapts"
+    note: >-
+      The inverse spectral construction adapts the interval packing and
+      bounded-overlap allocation of boundary measure in Lemma 3.2.
+  - title: "On the Direct Cauchy Theorem in Widom Domains: Positive and Negative Examples"
+    authors: ["Peter Yuditskii"]
+    type: "paper"
+    id: "arXiv:1007.4901"
+    relationship: "adapts"
+    note: >-
+      The proof of inverse spectral realization adapts formula (1.7) and the
+      reproducing-kernel construction to the divisor data used in the direct
+      Cauchy argument.
 related_formalizations:
   - id: "https://github.com/leanprover-community/mathlib4/tree/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52"
     relationship: "builds-on"
