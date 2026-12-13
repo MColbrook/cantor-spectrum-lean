@@ -1,6 +1,6 @@
 version: "v0.4"
 project:
-  name: "Cantor Spectrum Near the Bottom and a Spectral Half-Line for Bohr Almost-Periodic Schrödinger Operators"
+  name: "Cantor Spectrum Near the Bottom and a Spectral Half-Line for Bohr Almost-Periodic Schrödinger Operators in Lean"
   description: >-
     This Lean formalization gives an affirmative answer to Question 4 of Damanik,
     Fillman and Gorodetski. In every dimension d ≥ 2, there exist bounded real

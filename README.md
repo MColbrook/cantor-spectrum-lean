@@ -1,4 +1,4 @@
-# Cantor Spectrum Near the Bottom and a Spectral Half-Line for Bohr Almost-Periodic Schrödinger Operators
+# Cantor Spectrum Near the Bottom and a Spectral Half-Line for Bohr Almost-Periodic Schrödinger Operators in Lean
 
 **Matthew J. Colbrook**
 

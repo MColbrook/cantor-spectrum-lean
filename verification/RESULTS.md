@@ -7,7 +7,7 @@ The six numbered results are proved in `Solution.lean`. The comparison targets c
 | `Challenge.lean` | `acdd6e466fc6e7d6bb08313b0bb82a361ae8fb63b75536745226e306ef4a5721` |
 | `Solution.lean` | `e084977d855eb4588b55dfd3545b40dd9b9bb6eaec6244623cacfdd50fcafc2e` |
 | `comparator.json` | `3be059784af253c613581113e2b6c2abfc758d00e80afe6b374b1c32da502435` |
-| `formalization.yaml` | `0889acc3c0d942ab2f1038a9b38612f1aac6612497b81b5502a4648825bbf299` |
+| `formalization.yaml` | `72fefab25a83dd2b40792d7f45bd63a5f40b68a084771cd7bc92dc1b88ecd76b` |
 
 ## Release build and axiom checks
 
@@ -60,6 +60,8 @@ Your solution is okay!
 The formal proofs derive the geometric-series value \(1/16\), the density constants \(7/16\) and \(7/32\), the strict norm and measure budgets, and the logarithmic and stretched-exponential cover estimates symbolically. The implementation uses Mathlib's proof-producing `norm_num`, `ring`, `linarith` and `nlinarith` tactics and its real-analysis theorems. The Lean kernel checks their proof terms with Mathlib at `9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52` and Tau Ceti at `2d98ec7a2fe297d5f4efbc5a0425d49d53383ce0`. [Constants](../Cantor/Constants.lean) · [Pinned dependencies](../lake-manifest.json)
 
 ## Metadata validation
+
+The project title was updated to include "in Lean" on 13 December 2026. The updated metadata passed the same pinned v0.4 schema validation; its current hash is in the table above. The original validation output below is retained as a historical record.
 
 The metadata passed the standalone upstream v0.4 JSON Schema in an offline check with Python 3.10.12, PyYAML 5.4.1 and jsonschema 3.2.0. To repeat it, supply a local copy of the same upstream schema. The script checks its SHA-256 before validation. [Upstream v0.4 schema](https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json)
 
